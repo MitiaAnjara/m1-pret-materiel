@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées                                              | Difficulté rencontrée | Solution trouvée |
-| ----- | ------ | -------------------------------------------------------------- | --------------------- | ---------------- |
-| 22:15 | 1      | Squelette liste.html complété (8 trous), 3 équipements ajoutés |                       |                  |
-|       | 2      |                                                                |                       |                  |
-|       | 3      |                                                                |                       |                  |
-|       | 4      |                                                                |                       |                  |
-|       | 5      |                                                                |                       |                  |
-|       | 6      |                                                                |                       |                  |
+| Heure | Partie | Actions réalisées                                                  | Difficulté rencontrée                                                                     | Solution trouvée |
+| ----- | ------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ---------------- |
+| 22:15 | 1      | Squelette liste.html complété (8 trous), 3 équipements ajoutés     | Validation HTML non effectuée : le service du W3C était indisponible le 22 décembre 2026. |                  |
+| 22:59 | 2      | Squelette formulaire.html complété (4 trous),3 équipements ajoutés |                                                                                           |                  |
+|       | 3      |                                                                    |                                                                                           |                  |
+|       | 4      |                                                                    |                                                                                           |                  |
+|       | 5      |                                                                    |                                                                                           |                  |
+|       | 6      |                                                                    |                                                                                           |                  |
 
 ### Questions posées par le TP
 
@@ -50,7 +50,8 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse : Id est l'identifiant de la ligne de données et name est le nom du ligne de données. C'est l'id qui servira au php.
+> Réponse : Id est l'identifiant d'un élément de manière unique et sert à associé le label au champ
+> name donne le nom sous lequel la valeur du champ est envoyé . Donc c'est le name qui est utilisé au php
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
