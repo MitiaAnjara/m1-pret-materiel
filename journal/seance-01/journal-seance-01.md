@@ -16,13 +16,13 @@
 
 Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (je pourrais l'enseigner).
 
-| Compétence | 1 | 2 | 3 | 4 |
-|---|---|--|--|--|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☒ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☒ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
-| Tests responsive | ☐ | ☒ | ☐ | ☐ |
+| Compétence                        | 1   | 2   | 3   | 4   |
+| --------------------------------- | --- | --- | --- | --- |
+| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☒   |
+| Formulaire HTML                   | ☐   | ☐   | ☐   | ☒   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☒   | ☐   | ☐   |
+| Grille Bootstrap                  | ☐   | ☐   | ☒   | ☐   |
+| Tests responsive                  | ☐   | ☒   | ☐   | ☐   |
 
 ---
 
@@ -30,24 +30,27 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
-|---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
-| | 3 | | | |
-| | 4 | | | |
-| | 5 | | | |
-| | 6 | | | |
+| Heure | Partie | Actions réalisées                                              | Difficulté rencontrée | Solution trouvée |
+| ----- | ------ | -------------------------------------------------------------- | --------------------- | ---------------- |
+| 22:15 | 1      | Squelette liste.html complété (8 trous), 3 équipements ajoutés |                       |                  |
+|       | 2      |                                                                |                       |                  |
+|       | 3      |                                                                |                       |                  |
+|       | 4      |                                                                |                       |                  |
+|       | 5      |                                                                |                       |                  |
+|       | 6      |                                                                |                       |                  |
 
 ### Questions posées par le TP
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : indique au navigateur comment dimensionner et mettre à l'échelle la page selon l'écran de l'appareil, surtout sur mobile. Sans cette balise, le téléphone affiche la page comme sur un ordinateur, puis la réduit : tout devient minuscule.
+> le thead et le tbody sont séparer pour mieux structurer les données, et pour mieux gérer l'affichage:
+> thead regroupe les lignes des entête 
+> tbody regoupe les lignes de données 
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : Id est l'identifiant de la ligne de données et name est le nom du ligne de données. C'est l'id qui servira au php.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
