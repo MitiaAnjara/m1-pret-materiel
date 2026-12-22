@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées                                                  | Difficulté rencontrée                                                                     | Solution trouvée |
-| ----- | ------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ---------------- |
-| 22:15 | 1      | Squelette liste.html complété (8 trous), 3 équipements ajoutés     | Validation HTML non effectuée : le service du W3C était indisponible le 22 décembre 2026. |                  |
-| 22:59 | 2      | Squelette formulaire.html complété (4 trous),3 équipements ajoutés |                                                                                           |                  |
-|       | 3      |                                                                    |                                                                                           |                  |
-|       | 4      |                                                                    |                                                                                           |                  |
-|       | 5      |                                                                    |                                                                                           |                  |
-|       | 6      |                                                                    |                                                                                           |                  |
+| Heure | Partie | Actions réalisées                                                                                                                                                                                                                                                                          | Difficulté rencontrée                                                                                                                                 | Solution trouvée                                                                                                                                                                                                                   |
+| ----- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 22:15 | 1      | Squelette de `liste.html` complété (8 trous), trois équipements ajoutés et réponses sur `meta viewport`, `thead` et `tbody` rédigées.                                                                                                                                                      | Validation HTML impossible : le service du W3C était indisponible le 22 décembre 2026.                                                                | Indisponibilité documentée dans le journal ; validation à refaire lorsque le service sera disponible.                                                                                                                              |
+| 22:59 | 2      | Squelette de `formulaire.html` complété (4 trous), trois équipements ajoutés à la liste de choix et réponse sur `id` et `name` corrigée après explication de l'IA.                                                                                                                         | Confusion initiale entre `id` et `name` : je pensais que PHP récupérait la valeur du champ avec `id`.                                                 | Distinction clarifiée : `id` identifie le champ dans la page et permet de l'associer au `label` ; `name` est la clé utilisée pour transmettre sa valeur à PHP.                                                                     |
+| 23:08 | 3      | Avec l'aide de l'IA, intégration de la navigation responsive sur les deux pages, du lien actif, des conteneurs et marges, du tableau rayé avec survol et pastilles, des boutons « Voir », du formulaire Bootstrap avec dates en `col-md-6`, du bouton principal et du pied de page commun. | Difficulté à m'orienter dans la documentation Bootstrap et à repérer le composant de navigation ainsi que les classes adaptées au cahier des charges. | Consultation de la documentation officielle avec l'IA, puis intégration par l'IA des classes Bootstrap 5.3 et déplacement du bundle JavaScript avant `</body>`. Code, liens et labels vérifiés ; tests visuels aux trois largeurs. |
+|       | 4      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
+|       | 5      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
+|       | 6      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
 
 ### Questions posées par le TP
 
@@ -55,7 +55,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse :756  . C'est le **`navbar-expand-md`**
 
 ---
 
@@ -65,10 +65,15 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
+- **Partie / niveau** : Partie 3/niveau 2
+- **Essai seul avant le prompt** (durée, résultat) :5minutes j'ai regadé la documentation bootstrap , et j'ai eu du mâl à m'orienté donc j'ai préférer demandé à l'ia de m'aider .
+- **Prompt envoyé** :j'aimerai que tu m'aide a faire un barre responsive avec marque, 2 liens, bouton de repli sur mobile, lien de la page courante visible. en bootstrap5.3 montre moi où se trouve le navbar via le documentation bootstrap5.3 stp
+- **Réponse retenue** (résumé) : 
+	- **`navbar-expand-md`** : menu replié sous **768 px**, déplié à partir de cette largeur.
+	- **`navbar-brand`** : la marque.
+	- **`navbar-toggler`** : le bouton du menu mobile.
+	- **`data-bs-target="#menuPrincipal"`** : cible le bloc portant `id="menuPrincipal"`.
+	- **`active fw-bold`** : distingue visuellement la page courante ; `aria-current="page"` l’indique aux technologies d’assistance.
 - **Réponse rejetée ou modifiée**, avec la raison :
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
 - **Apprentissage** (une phrase, avec vos mots) :
