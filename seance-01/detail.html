@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,8 +9,10 @@
 </head>
 <body>
 <header>
-    <div class="container py-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3 py-3">
         <h1 class="mb-0">Prêt de matériel</h1>
+        <button class="btn btn-outline-secondary" type="button" id="boutonTheme"
+                aria-pressed="false">Mode sombre</button>
     </div>
     <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Navigation principale">
         <div class="container">
@@ -64,5 +66,6 @@
     </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/theme.js"></script>
 </body>
 </html>

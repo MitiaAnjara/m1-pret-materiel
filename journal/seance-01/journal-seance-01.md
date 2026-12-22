@@ -36,8 +36,8 @@ Une ligne par étape, remplie pendant le travail.
 | 22:59 | 2      | Squelette de `formulaire.html` complété (4 trous), trois équipements ajoutés à la liste de choix .                                                                                                                                                                                         |                                                                                                                                                       |                                                                                                                                                                                                                                    |
 | 23:08 | 3      | Avec l'aide de l'IA, intégration de la navigation responsive sur les deux pages, du lien actif, des conteneurs et marges, du tableau rayé avec survol et pastilles, des boutons « Voir », du formulaire Bootstrap avec dates en `col-md-6`, du bouton principal et du pied de page commun. | Difficulté à m'orienter dans la documentation Bootstrap et à repérer le composant de navigation ainsi que les classes adaptées au cahier des charges. | Consultation de la documentation officielle avec l'IA, puis intégration par l'IA des classes Bootstrap 5.3 et déplacement du bundle JavaScript avant `</body>`. Code, liens et labels vérifiés ; tests visuels aux trois largeurs. |
 | 23:58 | 4      | construction du html,bootstrap du detail.html. lien du bouton emprunter et voir                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
-|       | 5      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
-|       | 6      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
+| 00:15 | 5      | Rajout mode sombre . dans js/theme.js                                                                                                                                                                                                                                                      |                                                                                                                                                       |                                                                                                                                                                                                                                    |
+| 00:30 | 6      |                                                                                                                                                                                                                                                                                            |                                                                                                                                                       |                                                                                                                                                                                                                                    |
 
 ### Questions posées par le TP
 
@@ -102,10 +102,10 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+- **Défi choisi** (A, B, C ou D) : A, thème sombre.
+- **Démarche suivie** : brouillon proposé et intégré avec l'aide de l'IA. Utilisation de `data-bs-theme` sur `<html>` pour appliquer le thème à toute la page, conformément à la [documentation Bootstrap 5.3](https://getbootstrap.com/docs/5.3/customize/color-modes/). Un bouton est placé dans l'en-tête des trois pages pour rester accessible sur mobile, même lorsque le menu est replié. Le script commun `seance-01/js/theme.js` évite de recopier le JavaScript ; il modifie le thème, l'apparence active du bouton et son état accessible `aria-pressed`. Le texte « Mode sombre » reste identique pour nommer clairement la fonction du bouton. Les couleurs sont prises en charge par Bootstrap, sans CSS personnalisé.
+- **Résultat** (captures dans `journal/seance-01/captures/`) : bouton ajouté sur `liste.html`, `formulaire.html` et `detail.html`. Bascule clair → sombre → clair vérifiée par exécution du script avec une simulation des éléments HTML. Rendu visuel et captures des deux thèmes restant à réaliser dans le navigateur.
+- **Limites constatées** : le thème choisi n'est pas mémorisé ; chaque page revient au mode clair au chargement. La préférence du système n'est pas détectée.
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
@@ -122,55 +122,61 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+>`<header>` : en-tête de la page ou d’une section.
+`<nav>` : liens de navigation.
+`<main>` : contenu principal de la page.
+`<footer>` : pied de page, avec des informations comme le copyright.
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> Cliquer sur le label place le focus dans le champ. Cette association permet aussi aux lecteurs d’écran d’annoncer correctement son nom.
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+>  À **500 px** : le champ occupe toute la largeur ; les deux dates s’empilent.
+	 À **900 px** : il occupe **6 colonnes sur 12**, soit 50 % ; les dates sont côte à côte.
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> `container` : bloc centré dont la largeur maximale varie selon la taille de l’écran.
+ `container-fluid` : bloc qui occupe toujours toute la largeur disponible
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> 	Ca depend de l'ordre d'appel . Si le style.css est appellé apres bootstrap , ses regles peuvent être en priorité
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> Accelère le developpement grâce aux styles ,composants et outils 
+> Mais il faut apprendre les classes où avoir une documentation 
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
+- **Une notion maintenant claire** :le fonctionnement des classes responsive de Bootstrap : `col-md-6` place deux éléments côte à côte à partir de 768 px, et les empile en dessous.
+- **Une notion encore floue** : 
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Part du travail assistée par l'IA** (estimation en %) : 10%
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
-| Compétence | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Compétence                        | 1   | 2   | 3   | 4   |
+| --------------------------------- | --- | --- | --- | --- |
+| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☒   |
+| Formulaire HTML                   | ☐   | ☐   | ☐   | ☒   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☐   | ☒   | ☐   |
+| Grille Bootstrap                  | ☐   | ☐   | ☒   | ☐   |
+| Tests responsive                  | ☐   | ☐   | ☐   | ☒   |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
-- [ ] Sources placées dans `seance-01/`, commits poussés
+- [x] Pages validées sans erreur
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-01/` du dépôt public
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x] Sources placées dans `seance-01/`, commits poussés
 - [ ] Tag `seance-01` créé et poussé
